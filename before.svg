@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-label="Before">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f4e7df"/><stop offset="1" stop-color="#e8d5ca"/></linearGradient>
+ <radialGradient id="glow"><stop offset="0" stop-color="#c99b85" stop-opacity=".45"/><stop offset="1" stop-color="#c99b85" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1200" height="800" fill="url(#bg)"/>
+<circle cx="930" cy="150" r="310" fill="url(#glow)"/>
+<circle cx="210" cy="650" r="250" fill="url(#glow)"/>
+<path d="M0 680 Q260 590 480 690 T920 670 T1200 660 V800 H0Z" fill="#ffffff" opacity=".32"/>
+
+        <ellipse cx="600" cy="330" rx="145" ry="190" fill="#f3d9c8"/>
+        <path d="M470 270 Q460 80 620 110 Q760 125 735 290 Q700 190 625 185 Q540 180 470 270" fill="#4a3b35"/>
+        <path d="M520 320 Q550 300 575 320 M640 320 Q670 300 695 320" stroke="#75564a" stroke-width="9" fill="none" stroke-linecap="round"/>
+        <path d="M595 365 Q610 385 625 365" stroke="#b77c70" stroke-width="7" fill="none" stroke-linecap="round"/>
+        <path d="M560 430 Q610 455 660 430" stroke="#b76d68" stroke-width="9" fill="none" stroke-linecap="round"/>
+        <path d="M430 560 Q600 475 770 560 L820 760 L380 760Z" fill="#e6c6b1"/>
+        
+<text x="70" y="690" fill="#345744" font-family="Georgia,serif" font-size="54" font-weight="bold">Before</text>
+<text x="72" y="740" fill="#68766e" font-family="Arial,sans-serif" font-size="25">Illustrative gallery image only</text>
+</svg>
